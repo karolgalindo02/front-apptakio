@@ -1,0 +1,35 @@
+html .dark-theme {
+    color-scheme: dark;
+    --mat-sys-corner-small: 7px;
+    --mat-sys-background: #141a21;
+    --mat-sys-surface-bright: #1c252e;
+    --mat-sys-surface: #1c252e;
+    --mat-sys-surface-container: #1c252e;
+    --mat-sys-surface-container-low: #1c252e;
+    --mat-sys-on-background: #ffffff;
+    --mat-sys-outline: #465670;
+    --mat-sys-outline-variant: #465670;
+    --mdc-outlined-text-field-hover-outline-color: #465670;
+    --mdc-checkbox-unselected-hover-state-layer-color: #19212a;
+    --mat-menu-item-hover-state-layer-color: #19212a;
+    --mat-standard-button-toggle-state-layer-color: #19212a;
+    --mat-option-focus-state-layer-color: #19212a;
+    --mat-option-hover-state-layer-color: #19212a;
+    --mdc-switch-unselected-track-color: #19212a;
+    --mat-stepper-header-focus-state-layer-color: #19212a;
+    --mat-stepper-header-hover-state-layer-color: #19212a;
+    --mdc-dialog-supporting-text-color: var(--mat-sys-on-background);
+    --mat-expansion-header-hover-state-layer-color: #19212a;
+    --card-background: #1c252e;
+    --card-text-color: #ffffff;
+    --card-title-color: #e0e0e0;
+    --card-subtitle-color: #b0b0b0;
+    --mat-sys-surface: #141a21;
+  --mat-sys-surface-container: #141a21;
+  --mat-sys-surface-bright: #1c252e;
+  --mat-sys-on-background: rgba(255, 255, 255, 0.9);
+  --mat-sys-outline-variant: #2e3f50;
+  --mat-sys-primary: rgb(93, 135, 255);
+  --mat-sys-on-primary: #ffffff;
+    
+}

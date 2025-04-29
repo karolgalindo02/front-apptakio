@@ -1,0 +1,76 @@
+<div class="bg-light-primary rounded p-y-30 p-x-24 m-b-30 overflow-hidden">
+  <div class="row">
+    <div class="col-sm-8">
+      <h4 class="page-title m-0 f-s-20 f-w-600 m-b-16">Forms</h4>
+      <div class="d-flex align-items-center overflow-hidden">
+        <a href="/dashboard" class="breadcrumb-link">Dashboard</a>
+        <li style="margin-left: 20px;" class="breadcrumb-item">
+          <svg class="breadcrumb-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+            <path d="M7 3.34a10 10 0 1 1 -4.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 4.995 -8.336z" stroke-width="0" fill="currentColor"></path>
+          </svg>
+        </li>
+        <li class="breadcrumb-item active f-s-14">Create Users</li>
+      </div>
+    </div>
+    <div class="col-sm-4 text-right position-relative">
+      <div class="breadcrumb-icon"></div>
+      <img src="/assets/images/backgrounds/ChatBc.png" alt="breadcrumb" width="165">
+    </div>
+  </div>
+</div>
+
+<mat-card class="cardWithShadow theme-card">
+  <mat-card-header>
+    <mat-card-title class="m-b-0">Crear Usuario</mat-card-title>
+  </mat-card-header>
+  <mat-card-content class="b-t-1">
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+      <div class="row">
+        <div class="col-lg-6">
+          <mat-label class="f-w-600 m-b-8 d-block">Nombre</mat-label>
+          <mat-form-field appearance="outline" class="w-100" color="primary">
+            <input matInput placeholder="Nombre" formControlName="nombre" />
+          </mat-form-field>
+        </div>
+        <div class="col-lg-6">
+          <mat-label class="f-w-600 m-b-8 d-block">Correo</mat-label>
+          <mat-form-field appearance="outline" class="w-100" color="primary">
+            <input matInput type="email" placeholder="Correo" formControlName="correo" />
+          </mat-form-field>
+        </div>
+        <div class="col-lg-6">
+          <mat-label class="f-w-600 m-b-8 d-block">Contraseña</mat-label>
+          <mat-form-field appearance="outline" class="w-100" color="primary">
+            <input matInput type="password" placeholder="Contraseña" formControlName="contrasena" />
+          </mat-form-field>
+        </div>
+        <div class="col-lg-6">
+          <mat-label class="f-w-600 m-b-8 d-block">Proyecto</mat-label>
+          <mat-form-field appearance="outline" class="w-100">
+            <mat-select formControlName="proyecto">
+              <mat-option *ngFor="let proyecto of proyectos" [value]="proyecto.id">
+                {{ proyecto.nombre }}
+              </mat-option>
+            </mat-select>
+          </mat-form-field>
+        </div>
+        <div class="col-lg-6">
+          <mat-label class="f-w-600 m-b-8 d-block">Asignado A</mat-label>
+          <mat-form-field appearance="outline" class="w-100">
+            <mat-select formControlName="asignadoA">
+              <mat-option *ngFor="let usuario of usuarios" [value]="usuario.id">
+                {{ usuario.nombre }}
+              </mat-option>
+            </mat-select>
+          </mat-form-field>
+        </div>
+      </div>
+
+      <div class="m-t-12">
+        <button mat-flat-button color="primary" class="m-r-8" type="submit">Crear</button>
+        <button mat-stroked-button color="warn" type="button">Cancelar</button>
+      </div>
+    </form>
+  </mat-card-content>
+</mat-card>

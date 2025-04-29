@@ -1,0 +1,65 @@
+@use "sass:map";
+@use "@angular/material" as mat;
+
+@use "themecolors/blue_theme";
+
+@use "variables" as *;
+@use "override-component";
+@use "theme-variables/default-variables";
+@use "theme-variables/light-theme-variables";
+
+//container layout
+@use "layouts/transitions";
+@use "helpers/color";
+@use "helpers/border-color";
+@use "helpers/icon-size";
+@use "container";
+@use "layouts/layouts";
+@use "grid/grid";
+@use "helpers/custom-flex";
+@use "helpers";
+
+// pages
+@use "pages/auth";
+@import "pages/dashboards";
+
+// Modo oscuro
+html.dark-theme {
+  --mat-sys-level1: 0px 12px 24px -4px rgba(143, 176, 210, .02);
+  --mat-sys-level2: 0px 12px 24px -4px rgba(143, 176, 210, .02);
+  --mat-sys-level3: 0px 12px 24px -4px rgba(143, 176, 210, .02);
+  --mat-card-subtitle-text-color: rgba(255, 255, 255, .67);
+  --mdc-elevated-card-container-elevation: rgba(0, 0, 0, .2) 0px 0px 2px 0px;
+  --mdc-elevated-card-container-color: #1c252e;
+  color-scheme: dark;
+  --mat-sys-background: #141a21;
+  --mat-sys-on-background: rgba(255, 255, 255, .9);
+  --mat-sys-on-primary: #fff;
+  --mat-sys-surface-bright: #ffffff05;
+  --mat-sys-surface: #141a21;
+  --mat-sys-surface-container: #141a21;
+  --mat-sys-surface-container-low: #141a21;
+  --mat-sys-outline-variant: #2e3f50;
+  --mat-sys-outline: #2e3f50;
+  --mdc-outlined-text-field-hover-outline-color: #465670;
+  --mdc-checkbox-unselected-hover-state-layer-color: #19212a;
+  --mat-menu-item-hover-state-layer-color: #19212a;
+  --mat-standard-button-toggle-state-layer-color: #19212a;
+  --mat-option-focus-state-layer-color: #19212a;
+  --mat-option-hover-state-layer-color: #19212a;
+  --mdc-switch-unselected-track-color: #19212a;
+  --mat-stepper-header-focus-state-layer-color: #19212a;
+  --mat-stepper-header-hover-state-layer-color: #19212a;
+  --mat-expansion-header-hover-state-layer-color: #19212a;
+}
+
+html.blue_theme {
+  --mat-sys-primary: rgb(93, 135, 255);
+  --mat-sys-primary-fixed-dim: rgb(93, 135, 255, .15);
+  --mat-sys-secondary: rgb(68, 183, 247);
+  --mat-sys-secondary-fixed-dim: rgb(68, 183, 247, .15);
+}
+
+.dark-theme {
+  color: #ffffffab;
+}
