@@ -2,7 +2,6 @@ import { Component } from '@angular/core';
 import { NgApexchartsModule } from 'ng-apexcharts';
 import { MaterialModule } from 'src/app/material.module';
 
-
 interface stats {
     id: number;
     time: string;
@@ -23,40 +22,40 @@ export class AppRecentTransactionsComponent {
             id: 1,
             time: '09.30 am',
             color: 'primary',
-            subtext: 'Payment received from John Doe of $385.90',
+            subtext: '"Design Homepage" completed by John Doe',
         },
         {
             id: 2,
             time: '10.30 am',
             color: 'accent',
-            title: 'New sale recorded',
-            link: '#ML-3467',
+            title: 'New task assigned',
+            link: '#Task-1234',
         },
         {
             id: 3,
             time: '12.30 pm',
             color: 'success',
-            subtext: 'Payment was made of $64.95 to Michael',
+            subtext: '"Fix Login Bug" marked as completed by Michael',
         },
         {
             id: 4,
             time: '12.30 pm',
             color: 'warning',
-            title: 'New sale recorded',
-            link: '#ML-3467',
+            title: 'Task deadline approaching',
+            link: '#Task-5678',
         },
         {
             id: 5,
             time: '12.30 pm',
             color: 'error',
-            title: 'New arrival recorded',
-            link: '#ML-3467',
+            title: '"Database Migration" failed',
+            link: '#Task-9101',
         },
         {
             id: 6,
             time: '12.30 pm',
             color: 'success',
-            subtext: 'Payment Done',
+            subtext: '"Update Documentation" completed',
         },
     ];
 }

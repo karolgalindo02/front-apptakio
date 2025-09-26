@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "main",
+			"path": "../../../../../../../../Downloads/modernize-free-angular-v4/main"
+		},
+		{
+			"name": "front-todolist",
+			"path": "../../../../.."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "front-todolist"
+	}
+}

@@ -8,41 +8,40 @@ import { MatButtonModule } from '@angular/material/button';
 import { Component } from '@angular/core';
 
 export interface TaskData {
-  projectName: string;
-  category: string;
-  imagePath: string;
-  progress: number;
-  status: 'low' | 'medium' | 'high' | 'critical';
-  sales: number;
+  projectName: string; // Nombre del proyecto
+  assignedTo: string; // Usuario asignado
+  imagePath: string; // Imagen del proyecto
+  progress: number; // Progreso de la tarea
+  status: 'low' | 'medium' | 'high' | 'critical'; // Estado de la tarea
+  deadline: string; // Fecha límite
 }
 
 const TASKS_DATA: TaskData[] = [
   {
     projectName: 'Rediseño del sitio web',
-    category: 'Web Development',
+    assignedTo: 'Juan Pérez',
     imagePath: 'assets/images/products/s4.jpg',
     progress: 75,
     status: 'high',
-    sales: 120,
+    deadline: '2025-05-10',
   },
   {
     projectName: 'Aplicación móvil',
-    category: 'Mobile App',
+    assignedTo: 'María López',
     imagePath: 'assets/images/products/s5.jpg',
     progress: 50,
     status: 'medium',
-    sales: 80,
+    deadline: '2025-05-15',
   },
   {
     projectName: 'Sistema de gestión',
-    category: 'Software',
+    assignedTo: 'Carlos García',
     imagePath: 'assets/images/products/s6.jpg',
     progress: 90,
     status: 'low',
-    sales: 200,
+    deadline: '2025-05-20',
   },
 ];
-
 
 @Component({
   selector: 'app-tasks',
@@ -58,6 +57,6 @@ const TASKS_DATA: TaskData[] = [
   templateUrl: './tasks.component.html',
 })
 export class AppTasksComponent {
-  displayedColumns: string[] = ['project', 'progress', 'status', 'sales', 'actions'];
+  displayedColumns: string[] = ['project', 'assignedTo', 'progress', 'status', 'deadline', 'actions'];
   dataSource = TASKS_DATA;
 }
