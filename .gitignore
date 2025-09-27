@@ -40,3 +40,19 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# TypeScript config
+tsconfig.json
+tsconfig.*.json
+
+# Angular config
+angular.json
+
+# Package manager lock files (opcional, si no quieres compartirlos)
+package-lock.json
+yarn.lock
+
+# Otros archivos de configuración JSON que pueden ser locales
+*.local.json
+.env
+.env.*
